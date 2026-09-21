@@ -1,0 +1,1 @@
+.align-demo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:150px}.align-demo div{flex:1;padding:28px;background:#dbeafe;border-radius:14px;text-align:center;font-weight:900}.align-demo .order-last{order:3;background:#cffafe}

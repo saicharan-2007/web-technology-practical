@@ -1,0 +1,1 @@
+.pseudo-elements p{position:relative;padding:14px}.pseudo-elements p::before{content:"★ ";color:#2563eb}.pseudo-elements p::after{content:" ✓";color:#10b981}.pseudo-elements p::first-letter{font-size:1.8em;font-weight:900}.pseudo-elements p::first-line{font-weight:800}

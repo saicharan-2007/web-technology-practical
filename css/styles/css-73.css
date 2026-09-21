@@ -1,0 +1,1 @@
+.minmax-demo{display:grid;gap:12px}.clamp{font-size:clamp(1rem,3vw,2rem);padding:18px;background:#dbeafe;border-radius:14px}.min{width:min(100%,420px);padding:18px;background:#cffafe;border-radius:14px}.max{width:max(260px,50%);padding:18px;background:#fef3c7;border-radius:14px}

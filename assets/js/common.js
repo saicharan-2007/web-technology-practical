@@ -1,0 +1,1 @@
+(()=>{const r=document.documentElement;const s=localStorage.getItem('wt-theme');if(s==='dark')r.classList.add('dark');window.toggleTheme=()=>{r.classList.toggle('dark');localStorage.setItem('wt-theme',r.classList.contains('dark')?'dark':'light')}})();

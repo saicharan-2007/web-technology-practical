@@ -1,0 +1,1 @@
+.z-stage{position:relative;height:220px}.z-stage div{position:absolute;width:180px;height:110px;border-radius:16px;display:grid;place-items:center;font-weight:900}.z-back{left:30px;top:40px;background:#dbeafe;z-index:1}.z-mid{left:90px;top:70px;background:#bfdbfe;z-index:2}.z-front{left:150px;top:100px;background:#2563eb;color:#fff;z-index:3}

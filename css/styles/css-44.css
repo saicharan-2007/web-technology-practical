@@ -1,0 +1,1 @@
+.object-row{display:flex;gap:14px;flex-wrap:wrap}.object-row>div{flex:1;min-width:220px}.object-row img{width:100%;height:180px;border-radius:16px;background:#e2e8f0}.cover{object-fit:cover;object-position:center}.contain{object-fit:contain;object-position:center}.object-row span{display:block;margin-top:8px;font-weight:850}

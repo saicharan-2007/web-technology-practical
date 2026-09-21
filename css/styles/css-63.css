@@ -1,0 +1,1 @@
+.grid-media{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.grid-media div{padding:26px;background:#dbeafe;border-radius:14px;text-align:center;font-weight:900}@media(max-width:900px){.grid-media{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.grid-media{grid-template-columns:1fr}}

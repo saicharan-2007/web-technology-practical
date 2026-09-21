@@ -1,0 +1,1 @@
+:root{--brand:#2563eb;--soft:#dbeafe;--gap:12px}.variable-demo{color:var(--brand)}.var-card{padding:20px;background:var(--soft);border-radius:14px;margin-bottom:var(--gap)}.variable-demo button{padding:10px 14px;background:var(--brand);color:white;border:0;border-radius:10px}

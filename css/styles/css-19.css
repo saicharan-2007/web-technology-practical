@@ -1,0 +1,1 @@
+.responsive-nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.responsive-nav a{padding:10px 14px;border-radius:10px;text-decoration:none;background:#e0f2fe;font-weight:850}@media(max-width:560px){.responsive-nav{flex-direction:column;align-items:stretch}.responsive-nav a{text-align:center}}

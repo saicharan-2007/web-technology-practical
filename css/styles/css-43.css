@@ -1,0 +1,1 @@
+.filter-row{display:flex;gap:12px;flex-wrap:wrap}.filter-row img{width:120px;height:120px;object-fit:cover;border-radius:16px}.blur{filter:blur(2px)}.gray{filter:grayscale(1)}.bright{filter:brightness(1.35)}.contrast{filter:contrast(1.5)}

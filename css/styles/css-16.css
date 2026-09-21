@@ -1,0 +1,1 @@
+.responsive-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.responsive-cards div{padding:24px;background:#dbeafe;border-radius:14px;font-weight:900;text-align:center}@media(max-width:800px){.responsive-cards{grid-template-columns:1fr 1fr}}@media(max-width:520px){.responsive-cards{grid-template-columns:1fr}}

@@ -1,0 +1,3 @@
+(()=>{const out=document.getElementById('out');const ttt309=document.getElementById("ttt309"); const ttto309=document.getElementById("ttto309");
+let bd309=Array(9).fill(''),tr309='X';const wins309=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];ttt309.querySelectorAll('[data-cell309]').forEach(b=>b.onclick=()=>{let k=+b.dataset.cell309;if(bd309[k]||wins309.some(w=>w.every(i=>bd309[i]===tr309)))return;bd309[k]=tr309;b.textContent=tr309;if(wins309.some(w=>w.every(i=>bd309[i]===tr309))){ttto309.textContent=tr309+' wins!';return}tr309=tr309==='X'?'O':'X';ttto309.textContent=tr309+' turn'});
+})();

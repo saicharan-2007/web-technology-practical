@@ -1,0 +1,3 @@
+(()=>{const out=document.getElementById('out');const b34=document.getElementById("b34"); const b340=document.getElementById("b340"); const b341=document.getElementById("b341"); const sw34=document.getElementById("sw34");
+let ti34=null,st34=0,el34=0;const rr34=()=>{let ms=el34+(ti34?Date.now()-st34:0),s=Math.floor(ms/1000);sw34.textContent=`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}.${Math.floor(ms%1000/100)}`};b34.onclick=()=>{if(!ti34){st34=Date.now();ti34=setInterval(rr34,100)}};b340.onclick=()=>{if(ti34){el34+=Date.now()-st34;clearInterval(ti34);ti34=null;rr34()}};b341.onclick=()=>{clearInterval(ti34);ti34=null;el34=0;rr34()};
+})();

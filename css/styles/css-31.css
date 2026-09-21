@@ -1,0 +1,1 @@
+.gradient-row{display:flex;gap:12px;flex-wrap:wrap}.gradient-row div{flex:1;min-width:220px;min-height:130px;display:grid;place-items:center;border-radius:16px;color:#0f172a;font-weight:950}.linear{background:linear-gradient(135deg,#bfdbfe,#cffafe)}.radial{background:radial-gradient(circle,#fef3c7,#fde68a)}

@@ -1,0 +1,1 @@
+.opacity-row{display:flex;gap:12px}.opacity-row div{width:120px;height:90px;display:grid;place-items:center;border-radius:14px;background:#2563eb;color:white;font-weight:900}.o100{opacity:1}.o70{opacity:.7}.o40{opacity:.4}

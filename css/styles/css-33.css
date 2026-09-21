@@ -1,0 +1,1 @@
+.shape-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.shape-row div{display:grid;place-items:center;background:#dbeafe;color:#1d4ed8;font-weight:900}.rounded{width:150px;height:90px;border-radius:22px}.pill{padding:14px 24px;border-radius:999px}.circle{width:90px;height:90px;border-radius:50%}.cut{width:120px;height:90px;border-radius:8px 30px 8px 30px}
